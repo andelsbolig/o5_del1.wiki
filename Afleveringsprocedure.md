@@ -1,3 +1,5 @@
+
+<img width="1426" alt="Screenshot 2022-09-28 at 11 40 31" src="https://user-images.githubusercontent.com/113904968/192746136-5f4fca7c-79c9-4886-a1f0-d807d0d98aec.png">
 Alle afleveringer foregår ved at uploade en zip-fil (arkiv-fil), som er genereret af IntelliJ. Navnet på denne fil bliver bestemt af Projektnavnet i IntelliJ. 
 
 Fil/Projektnavn skal være: G<Gruppenummer>_<Projektnavn>.zip (eksempel: G06_del1.zip)
