@@ -1,4 +1,3 @@
-# CDIO delopgave 1
 ## Indledning
 I denne opgave i kurserne Indledende programmering og Udviklingsmetoder til IT-systemer har spilfirmaet IOOuterActive fået en opgave. I er udviklerne og er opdelt i grupper, som hver især skal analysere, designe, implementere og teste denne opgave. Til brug for dette får I kundens vision og projektlederens bemærkninger. I har mulighed for at stille spørgsmål til hjælpelærerne, som spiller rollen som projektleder, som har mulighed for at tale med kunden. Derfor er det vigtigt at I specificerer hvem, det er I stiller et spørgsmål til. I må acceptere at især kunden og til dels projektlederen nogle gange er lang tid om at svare.
 
